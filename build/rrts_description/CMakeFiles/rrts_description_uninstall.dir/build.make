@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ruqayya/rrts_ws/src/rrts_description
+CMAKE_SOURCE_DIR = /home/ruqayya/rrts_sim2_test/src/rrts_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ruqayya/rrts_ws/build/rrts_description
+CMAKE_BINARY_DIR = /home/ruqayya/rrts_sim2_test/build/rrts_description
 
 # Utility rule file for rrts_description_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/rrts_description_uninstall.dir/compiler_depend.make
 include CMakeFiles/rrts_description_uninstall.dir/progress.make
 
 CMakeFiles/rrts_description_uninstall:
-	/usr/bin/cmake -P /home/ruqayya/rrts_ws/build/rrts_description/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/ruqayya/rrts_sim2_test/build/rrts_description/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 rrts_description_uninstall: CMakeFiles/rrts_description_uninstall
 rrts_description_uninstall: CMakeFiles/rrts_description_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/rrts_description_uninstall.dir/clean:
 .PHONY : CMakeFiles/rrts_description_uninstall.dir/clean
 
 CMakeFiles/rrts_description_uninstall.dir/depend:
-	cd /home/ruqayya/rrts_ws/build/rrts_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ruqayya/rrts_ws/src/rrts_description /home/ruqayya/rrts_ws/src/rrts_description /home/ruqayya/rrts_ws/build/rrts_description /home/ruqayya/rrts_ws/build/rrts_description /home/ruqayya/rrts_ws/build/rrts_description/CMakeFiles/rrts_description_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/ruqayya/rrts_sim2_test/build/rrts_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ruqayya/rrts_sim2_test/src/rrts_description /home/ruqayya/rrts_sim2_test/src/rrts_description /home/ruqayya/rrts_sim2_test/build/rrts_description /home/ruqayya/rrts_sim2_test/build/rrts_description /home/ruqayya/rrts_sim2_test/build/rrts_description/CMakeFiles/rrts_description_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/rrts_description_uninstall.dir/depend
 
